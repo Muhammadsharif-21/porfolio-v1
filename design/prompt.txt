@@ -1,0 +1,2 @@
+this is my old page withe details make it like this this for deploayment https://muhammadsharif-21.github.io/portfolio/
+ You can hotlink images from the html
